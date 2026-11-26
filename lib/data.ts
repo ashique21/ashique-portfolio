@@ -198,3 +198,48 @@ export const experience: ExperienceItem[] = [
     points: ["CGPA 9.07"],
   },
 ];
+
+export type TravelPhoto = {
+  src: string;
+  alt: string;
+  caption: string;
+  size: "large" | "wide" | "small";
+};
+
+export const travelPhotos: TravelPhoto[] = [
+  {
+    src: "/images/travel/trip1.jpg",
+    alt: "Tents pitched on a snowfield below snow-capped peaks",
+    caption: "Sar Pass Trek · 2026",
+    size: "large",
+  },
+  {
+    src: "/images/travel/trip2.jpg",
+    alt: "Autumn trees and snow-capped mountains in a Himalayan valley",
+    caption: "Himachal Pradesh · 2025",
+    size: "wide",
+  },
+  {
+    src: "/images/travel/trip3.jpg",
+    alt: "A mountain road in Ladakh seen from a motorbike",
+    caption: "Ladakh Bike Trip · 2026",
+    size: "small",
+  },
+  {
+    src: "/images/travel/trip4.jpg",
+    alt: "A trekker with arms outstretched facing snow-capped mountains",
+    caption: "Himachal Pradesh · 2025",
+    size: "small",
+  },
+];
+
+export const travelFacts = [
+  { value: "6", label: "trips planned and led" },
+  { value: "81", label: "days on the road" },
+  { value: "4–12", label: "travellers per group" },
+  { value: "5,300 m+", label: "highest pass crossed" },
+  { value: "6 of 6", label: "trips under budget" },
+];
+
+export const travelStory =
+  "Six self-planned trips between 2023 and 2026 across Goa, Uttarakhand, Himachal Pradesh, Kashmir and Ladakh, handling itineraries, budgets, bookings, group cash and transport myself.";
