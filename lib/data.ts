@@ -159,3 +159,42 @@ export const alsoUse = [
   "VS Code",
   "Android Studio",
 ];
+
+export type ExperienceItem = {
+  period: string;
+  kind: "Internship" | "Leadership" | "Education";
+  title: string;
+  organisation: string;
+  points: string[];
+};
+
+export const experience: ExperienceItem[] = [
+  {
+    period: "Jan 2026 – Mar 2026",
+    kind: "Internship",
+    title: "Software Development Intern",
+    organisation: "M2H Infotech, Kozhikode, Kerala",
+    points: [
+      "Contributed to the UAB WPS and UAB FTS projects in a fintech software environment using Java and Spring Boot.",
+      "Documented the legacy FTS system, capturing its structure and functionality to support maintenance and future development.",
+      "Completed as part of the B.Voc. Software Development curriculum.",
+    ],
+  },
+  {
+    period: "2025",
+    kind: "Leadership",
+    title: "Event & Finance Coordinator",
+    organisation: "Skilla Tech Fest, Farook College",
+    points: [
+      "Co-led a national-level technical fest with 500+ participants.",
+      "Managed an INR 1.5 lakh budget, including sponsorships and vendor coordination.",
+    ],
+  },
+  {
+    period: "Graduated",
+    kind: "Education",
+    title: "B.Voc. in Software Development",
+    organisation: "Farook College (Autonomous), Kozhikode · University of Calicut",
+    points: ["CGPA 9.07"],
+  },
+];
