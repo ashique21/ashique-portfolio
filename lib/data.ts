@@ -49,3 +49,113 @@ export const aboutContent = {
   },
   languages: "Malayalam (Native) · English (Professional) · Hindi (Conversational)",
 };
+
+export type Project = {
+  title: string;
+  year?: string;
+  description: string;
+  tags: string[];
+  href?: string;
+  image?: string;
+};
+
+export const projects: Project[] = [
+    {
+    title: "Right Architects",
+    description:
+      "A company website built with Next.js and a Sanity CMS backend, so the client can manage their own content. Live and publicly deployed for a real business.",
+    tags: ["Next.js", "Sanity CMS"],
+    href: "https://therightarchitects.com",
+    image: "/images/projects/project1.png",
+  },
+  {
+    title: "Time-Series Bitcoin Price Predictor",
+    year: "2025",
+    description:
+      "An LSTM deep learning model that forecasts Bitcoin prices from historical data, evaluated with RMSE, MAE and R² metrics.",
+    tags: ["Python", "TensorFlow", "Keras", "LSTM", "Pandas", "Matplotlib"],
+  },
+  {
+    title: "FC Assistant",
+    year: "2024",
+    description:
+      "An AI virtual assistant that automates student queries at Farook College, using the OpenAI GPT API and speech recognition.",
+    tags: ["Python", "OpenAI GPT API", "NLP"],
+  },
+  {
+    title: "AI Verse",
+    year: "2023",
+    description:
+      "A web application that aggregates AI tools, integrating the OpenAI and Unsplash APIs and browser speech synthesis.",
+    tags: ["HTML", "CSS", "JavaScript", "OpenAI API", "Unsplash API"],
+  },
+];
+
+export type ExpertiseArea = {
+  title: string;
+  icon: "web" | "python" | "ai" | "java" | "data" | "coordination";
+  description: string;
+  skills: string[];
+  dark?: boolean;
+};
+
+export const expertise: ExpertiseArea[] = [
+  {
+    title: "Next.js & React",
+    icon: "web",
+    description:
+      "Modern, content-managed websites, including a live site for a real business client.",
+    skills: ["Next.js", "React.js", "JavaScript", "HTML", "CSS", "Sanity CMS"],
+  },
+  {
+    title: "Python",
+    icon: "python",
+    description:
+      "Data work and AI-powered applications, from forecasting models to assistants.",
+    skills: ["Python", "Pandas", "Matplotlib"],
+  },
+  {
+    title: "AI & Machine Learning",
+    icon: "ai",
+    description:
+      "Deep learning for time-series forecasting and language-based applications.",
+    skills: ["TensorFlow", "Keras", "LSTM", "NLP", "OpenAI API"],
+  },
+  {
+    title: "Java & Spring Boot",
+    icon: "java",
+    description:
+      "Backend development in a fintech environment during my internship at M2H Infotech.",
+    skills: ["Java", "Spring Boot", "REST APIs"],
+  },
+  {
+    title: "Databases & APIs",
+    icon: "data",
+    description:
+      "Storing content and data, and integrating third-party APIs into applications.",
+    skills: ["MySQL", "MongoDB", "Sanity CMS", "REST APIs", "Postman"],
+  },
+  {
+    title: "Coordination & Delivery",
+    icon: "coordination",
+    description:
+      "Planning, organising and delivering with groups, from the Skilla tech fest to six self-planned trips.",
+    skills: [
+      "Planning & budgeting",
+      "Group coordination",
+      "Vendor & operator coordination",
+      "On-the-spot problem solving",
+    ],
+    dark: true,
+  },
+];
+
+export const alsoUse = [
+  "Dart",
+  "Flutter",
+  "C",
+  "Git",
+  "GitHub",
+  "VS Code",
+  "Android Studio",
+];
